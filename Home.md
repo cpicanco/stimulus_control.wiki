@@ -14,6 +14,7 @@ Welcome to the validation_project wiki!
 - to copy the bass library to the local system you can type in terminal:
  
 > cd 'bass lib location'
+
 > sudo cp libbass.so /usr/local/lib
 
 - gives permissions to the library
