@@ -13,14 +13,16 @@ Welcome to the validation_project wiki!
 - choose the 32 or the 64 bit version
 - to copy the bass library to the local system you can type in terminal:
  
-cd 'bass lib location'
-sudo cp libbass.so /usr/local/lib
+> cd 'bass lib location'
+> sudo cp libbass.so /usr/local/lib
 
 - gives permissions to the library
-sudo chmod a+rx /usr/local/lib/libbass.so
+
+> sudo chmod a+rx /usr/local/lib/libbass.so
 
 - configuration
-sudo ldconfig
+
+> sudo ldconfig
 
 3) Done!
 
