@@ -1,30 +1,21 @@
 Welcome to the validation_project wiki!
 
-## Compiling from Source.
+#### Compiling from Source.
 
-### Linux
+##### Linux
 
 1) Install [Lazarus 1.2.6](http://www.lazarus.freepascal.org/);
 
-2) Install the bass library:
+2) Download the zip source or clone the repository;
 
-- take note of your cpu bits (32 or 64)
-- find the location of the bass library (see 'dependency/lbass' folder)
-- choose the 32 or the 64 bit version
-- to copy the bass library to the local system you can type in terminal:
- 
-> cd 'bass lib location'
+3) Install the bass library:
 
-> sudo cp libbass.so /usr/local/lib
+4) Done!
 
-- gives permissions to the library
+##### Windows
 
-> sudo chmod a+rx /usr/local/lib/libbass.so
+1) Install [Lazarus 1.2.6](http://www.lazarus.freepascal.org/);
 
-- configuration
+2) Download the windows branch zip source or clone the windows branch of the repository;
 
-> sudo ldconfig
-
-3) Done!
-
-
+4) Done!
