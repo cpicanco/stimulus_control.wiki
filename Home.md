@@ -8,7 +8,7 @@ Welcome to the validation_project wiki!
 
 2) Download the zip source or clone the repository;
 
-3) Install the bass library:
+3) [Install](https://github.com/cpicanco/validation_project/wiki/How-to-install-the-bass-library-on-linux%3F) the bass library:
 
 4) Done!
 
