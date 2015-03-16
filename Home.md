@@ -2,6 +2,10 @@ Welcome to the validation_project wiki!
 
 #### Compiling from Source.
 
+##### All systems
+
+1) Playing videos requires the installation of the [VideoLan Player](http://www.videolan.org/vlc/index.html)
+
 ##### Linux
 
 1) Install [Lazarus 1.2.6](http://www.lazarus.freepascal.org/);
