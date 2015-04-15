@@ -4,22 +4,23 @@ Welcome to the validation_project wiki!
 
 ##### All systems
 
-1) Playing videos requires the installation of the [VideoLan Player](http://www.videolan.org/vlc/index.html)
+- Install [Lazarus 1.2.6](http://www.lazarus.freepascal.org/);
+
+- Playing videos requires the installation of the [VideoLan Player](http://www.videolan.org/vlc/index.html)
 
 ##### Linux
 
-1) Install [Lazarus 1.2.6](http://www.lazarus.freepascal.org/);
 
-2) Download the zip source or clone the repository;
+- Download the zip source or clone the repository;
 
-3) [Install](https://github.com/cpicanco/validation_project/wiki/How-to-install-the-bass-library-on-linux%3F) the bass library:
+- [Install](https://github.com/cpicanco/validation_project/wiki/How-to-install-the-bass-library-on-linux%3F) the bass library:
 
-4) Done!
+- [Install](https://github.com/cpicanco/validation_project/wiki/How-to-install-zeromq-on-linux%3F) zeromq
 
-##### Windows
+- Done!
 
-1) Install [Lazarus 1.2.6](http://www.lazarus.freepascal.org/);
+##### Windows (not up to date)
 
-2) Download the windows branch zip source or clone the windows branch of the repository;
+- Download the windows branch zip source or clone the windows branch of the repository;
 
-4) Done!
+- Done!
