@@ -19,8 +19,8 @@ Welcome to the validation_project wiki!
 
 - Done!
 
-##### Windows (not up to date)
+##### Windows 8, 8.1, 10
 
-- Download the windows branch zip source or clone the windows branch of the repository;
+- Copy the 32bits version of the dlls in the dependency folder to the `.exe` folder.
 
 - Done!
