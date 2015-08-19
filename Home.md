@@ -4,7 +4,7 @@ Welcome to the validation_project wiki!
 
 ##### All systems
 
-- Install [Lazarus 1.2.6](http://www.lazarus.freepascal.org/);
+- Install [Lazarus 1.4.2](http://www.lazarus.freepascal.org/);
 
 - Playing videos requires the installation of the [VideoLan Player](http://www.videolan.org/vlc/index.html)
 
