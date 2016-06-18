@@ -1,4 +1,4 @@
-1. follow the [zeromq installation instructions](zeromq.org/area:download), section "To build on UNIX-like systems";
+1. follow the [zeromq installation instructions](http://www.zeromq.org), section "To build on UNIX-like systems";
 
 2. to install the python bindings (necessary to the Pupil Server side), use a command that will not mess up with your custom zeromq setup:
 
