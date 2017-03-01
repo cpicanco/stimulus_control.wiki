@@ -21,6 +21,8 @@ Welcome to the validation_project wiki!
 
 ##### Windows 8, 8.1, 10
 
-- Copy the 32bits version of the dlls in the dependency folder to the `.exe` folder.
+- Install GitHub GUI for windows: https://desktop.github.com/.
+- Clone the repository using the GUI (search google if you don't know what git clone is)
+- Copy the 32bits version of `*.dll` files (you can find them inside the `dependency` folder) to the `.exe` folder.
 
 - Done!
