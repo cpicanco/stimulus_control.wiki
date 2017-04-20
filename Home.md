@@ -30,7 +30,7 @@ git clone --recursive https://github.com/cpicanco/stimulus_control.git
   - from `stimulus_control/dependency/inpout32.dll` to `stimulus_control/inpout32.dll` (optional)
 - Install [Lazarus 1.6.4](http://www.lazarus.freepascal.org/);
 - Open Lazarus
-- Choose the Build Mode of your platform (for example, `Windows64 release`);
+- Choose the Build Mode for your platform (for example, `Windows64 release`);
 - press the play button or F9;
 - Done!
 
