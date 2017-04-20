@@ -34,6 +34,8 @@ git clone --recursive https://github.com/cpicanco/stimulus_control.git
 - press the play button or F9;
 - Done!
 
+**NOTE:** Install [Visual C++ redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) if necessary (libzmq dependency).
+
 ### Synchronizing
 
 To synchronize your source code and be updated with recent changes:
@@ -44,9 +46,6 @@ To synchronize your source code and be updated with recent changes:
 cd .\stimulus_control
 git pull
 ```
-
-**NOTE:** Install [Visual C++ redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) if necessary (libzmq dependency).
-
 ## Optional for all systems
 
 - Install [VideoLan Player](http://www.videolan.org/vlc/index.html)
