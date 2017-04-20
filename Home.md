@@ -1,8 +1,8 @@
 Welcome to the Stimulus Control wiki!
 
-### Compiling from Source.
+# Compiling from Source.
 
-#### Linux
+## Linux
 
 - Install [Lazarus 1.6.2] 64 bits (http://www.lazarus.freepascal.org/);
 - Download the zip source or clone the repository;
@@ -12,7 +12,9 @@ Welcome to the Stimulus Control wiki!
 
 - Done!
 
-#### Windows 8 or later
+## Windows 8 or later
+
+### Compiling
 - Create an account on Github;
 - Install `GitHub Desktop` for windows: https://desktop.github.com/.
 - Associate your account to `Github Desktop`.
@@ -32,9 +34,20 @@ git clone --recursive https://github.com/cpicanco/stimulus_control.git
 - press the play button or F9;
 - Done!
 
+### Synchronizing
+
+To synchronize your source code and be updated with recent changes:
+
+- Open `GitHub Shell`;
+- Write:
+```
+cd .\stimulus_control
+git pull
+```
+
 **NOTE:** Install [Visual C++ redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) if necessary (libzmq dependency).
 
-#### Optional for all systems
+## Optional for all systems
 
 - Install [VideoLan Player](http://www.videolan.org/vlc/index.html)
 - Install `EpikTimer` package and rebuild Lazarus, instructions here: http://wiki.freepascal.org/EpikTimer
