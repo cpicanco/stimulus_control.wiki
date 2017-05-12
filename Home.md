@@ -51,6 +51,7 @@ cd .\stimulus_control
 git stash
 git pull
 ```
+- Recompile the program.
 - Done!
 
 ## Optional for all systems
