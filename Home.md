@@ -16,7 +16,7 @@ Welcome to the Stimulus Control wiki!
 
 - Done!
 
-## Windows 8 or later
+## Windows 7 or later
 
 ### Compiling
 - Create an account on Github;
