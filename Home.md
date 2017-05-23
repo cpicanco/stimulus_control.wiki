@@ -16,7 +16,7 @@ Welcome to the Stimulus Control wiki!
 
 - Done!
 
-## Windows 7 or later
+## Windows 7 SP1 or later
 
 ### Compiling
 - Create an account on Github;
@@ -39,6 +39,8 @@ git clone --recursive https://github.com/cpicanco/stimulus_control.git
 - Enjoy!
 
 **NOTE:** Install [Visual C++ redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) if necessary (libzmq dependency). If you have a 32bits machine install the `vc_redist.x86.exe` file, if you have a 64bits machine, install the `vc_redist.x64.exe` file.
+
+**NOTE:** The distributed `libzmq.dll` requires service pack 1: https://superuser.com/a/1041874
 
 ### Synchronizing
 
