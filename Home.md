@@ -8,7 +8,7 @@ Welcome to the Stimulus Control wiki!
 
 ## Linux
 
-- Install Lazarus 1.6.2, 64 bits (http://www.lazarus.freepascal.org/);
+- Install Lazarus 1.8X, 64 bits (http://www.lazarus.freepascal.org/);
 - Download the zip source or clone the repository;
 - [Install](https://github.com/cpicanco/validation_project/wiki/How-to-install-the-bass-library-on-linux%3F) the bass library;
 
