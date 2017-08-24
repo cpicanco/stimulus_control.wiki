@@ -1,4 +1,4 @@
-Lazarus environment can improve a lot its debugging experience. The present page aims to centralize some issues that may occur while debugging with GDB debugger and its possible fixes.
+The present page aims to centralize some issues that may occur while debugging with GDB debugger and its possible fixes.
 
 _______
 
