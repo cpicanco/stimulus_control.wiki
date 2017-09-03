@@ -30,7 +30,7 @@ git clone --recursive https://github.com/cpicanco/stimulus_control.git
 - go to the `stimulus_control` cloned folder using your file explorer.
 - Copy platform specific (64 or 32 bits) `*.dll` files from the `dependency` folder to the `stimulus_control.exe` file folder, for example:
   - from `stimulus_control/dependency/lbass/windows/64/bass.dll` to `stimulus_control/bass.dll`
-  - from `stimulus_control/dependency/libzmq/win10-64/libzmq.dll` to `stimulus_control/libzmq.dll`
+  - from `stimulus_control/dependency/libzmq-builds/windows/64/libzmq.dll` to `stimulus_control/libzmq.dll`
   - from `stimulus_control/dependency/inpout32.dll` to `stimulus_control/inpout32.dll` (optional)
 - Install [Lazarus IDE](http://www.lazarus.freepascal.org/) (in this case 64 bits);
 - Open Lazarus
