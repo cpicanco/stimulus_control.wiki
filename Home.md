@@ -38,9 +38,11 @@ git clone --recursive https://github.com/cpicanco/stimulus_control.git
 - Press the play button (the green one) or F9 and wait until compilation is done;
 - Enjoy!
 
-**NOTE:** Install [Visual C++ redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) if necessary (libzmq dependency). If you have a 32bits machine install the `vc_redist.x86.exe` file, if you have a 64bits machine, install the `vc_redist.x64.exe` file.
+**NOTE:** Install Visual C++ redistributable 2017 if necessary (libzmq dependency):
+  - install [vc_redist.x86.exe](https://go.microsoft.com/fwlink/?LinkId=746571) for 32bits machines.
+  - Install [vc_redist.x64.exe](https://go.microsoft.com/fwlink/?LinkId=746572) for 64bits machines.
 
-**NOTE:** The distributed `libzmq.dll` requires service pack 1: https://superuser.com/a/1041874
+**NOTE:** The distributed `libzmq.dll` requires at least service pack 1: https://superuser.com/a/1041874
 
 ### Synchronizing
 
